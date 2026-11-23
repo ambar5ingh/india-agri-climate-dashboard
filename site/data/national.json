@@ -1114,6 +1114,156 @@
   ]
  },
  {
+  "code": "SL.AGR.EMPL.ZS",
+  "label": "Employment in agriculture",
+  "unit": "% of total employment",
+  "theme": "Livelihoods",
+  "source": "World Bank Open Data",
+  "source_url": "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS?locations=IN",
+  "points": [
+   {
+    "year": 1991,
+    "value": 63.13
+   },
+   {
+    "year": 1992,
+    "value": 62.9
+   },
+   {
+    "year": 1993,
+    "value": 62.66
+   },
+   {
+    "year": 1994,
+    "value": 62.37
+   },
+   {
+    "year": 1995,
+    "value": 61.97
+   },
+   {
+    "year": 1996,
+    "value": 61.51
+   },
+   {
+    "year": 1997,
+    "value": 61.16
+   },
+   {
+    "year": 1998,
+    "value": 60.65
+   },
+   {
+    "year": 1999,
+    "value": 59.88
+   },
+   {
+    "year": 2000,
+    "value": 59.61
+   },
+   {
+    "year": 2001,
+    "value": 58.89
+   },
+   {
+    "year": 2002,
+    "value": 58.21
+   },
+   {
+    "year": 2003,
+    "value": 57.16
+   },
+   {
+    "year": 2004,
+    "value": 56.0
+   },
+   {
+    "year": 2005,
+    "value": 55.02
+   },
+   {
+    "year": 2006,
+    "value": 54.27
+   },
+   {
+    "year": 2007,
+    "value": 53.37
+   },
+   {
+    "year": 2008,
+    "value": 52.88
+   },
+   {
+    "year": 2009,
+    "value": 51.94
+   },
+   {
+    "year": 2010,
+    "value": 51.06
+   },
+   {
+    "year": 2011,
+    "value": 49.08
+   },
+   {
+    "year": 2012,
+    "value": 47.09
+   },
+   {
+    "year": 2013,
+    "value": 46.24
+   },
+   {
+    "year": 2014,
+    "value": 45.25
+   },
+   {
+    "year": 2015,
+    "value": 44.28
+   },
+   {
+    "year": 2016,
+    "value": 43.2
+   },
+   {
+    "year": 2017,
+    "value": 42.27
+   },
+   {
+    "year": 2018,
+    "value": 41.29
+   },
+   {
+    "year": 2019,
+    "value": 40.65
+   },
+   {
+    "year": 2020,
+    "value": 44.68
+   },
+   {
+    "year": 2021,
+    "value": 44.08
+   },
+   {
+    "year": 2022,
+    "value": 42.86
+   },
+   {
+    "year": 2023,
+    "value": 43.51
+   },
+   {
+    "year": 2024,
+    "value": 42.35
+   },
+   {
+    "year": 2025,
+    "value": 41.63
+   }
+  ]
+ },
+ {
   "code": "EG.FEC.RNEW.ZS",
   "label": "Renewable energy consumption",
   "unit": "% of final energy",
